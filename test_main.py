@@ -1,4 +1,4 @@
-from main import is_even, get_avg
+from main import is_even, get_avg, add
 
 def test_is_even():
     assert is_even(5) == False
@@ -19,3 +19,8 @@ def test_get_avg_empty():
 
 def test_get_avg_float():
     assert get_avg([1.5, 2.5, 3.5]) == 2.5
+
+def test_add():
+    assert add(2, 8) == 10
+    assert add(-8, -4) == -12
+    assert add(5, -4) == 1
