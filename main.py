@@ -19,3 +19,8 @@ def get_avg(nums: List[int]) -> float:
 
 def add(a: int, b: int) -> int:
     return a+b
+
+def get_perimetr(a,b):
+    if a > 0 and b > 0:
+        return (a+b) * 2
+    raise ValueError('Длина сторон должна быть положительной')

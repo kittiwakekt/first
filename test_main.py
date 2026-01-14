@@ -1,4 +1,5 @@
-from main import is_even, get_avg, add
+import pytest
+from main import is_even, get_avg, add, get_perimetr
 
 def test_is_even():
     assert is_even(5) == False
@@ -24,3 +25,23 @@ def test_add():
     assert add(2, 8) == 10
     assert add(-8, -4) == -12
     assert add(5, -4) == 1
+
+def test_get_perimetr():
+    assert get_perimetr(2, 4) == 12
+    assert get_perimetr(8, 22) == 60
+
+def test_get_perimetr_error():
+    with pytest.raises(ValueError):
+        get_perimetr(-2, -4)
+
+    with pytest.raises(ValueError):
+        assert get_perimetr(-2, 4)
+
+    with pytest.raises(ValueError):
+        assert get_perimetr(2, -4)
+
+    with pytest.raises(ValueError):    
+        assert get_perimetr(0, 4)
+
+    with pytest.raises(ValueError):
+        assert get_perimetr(2, 0)
